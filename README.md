@@ -1,4 +1,6 @@
 # Android-Development-Essentials
+## 🔓 Conceptual
+### [baseline profieling , art , aot, jit - বাংলায় বিস্তারিত](https://github.com/hasib824/Android-Development-Essentials/blob/main/android_baseline_profile_and_runtime_tutorial_bn.md)
 
 ## 🔓 Kotlin Core Concepts
 
